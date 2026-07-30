@@ -12,4 +12,16 @@ Currently Learning:
 - Assemblies
 - Python
 - Git & GitHub
+- 
+## 📂 Repository Contents
 
+- AutoCAD Projects
+- SolidWorks Parts
+- Assemblies
+- Sheet Metal Designs
+- Python Programs
+- Practice Exercises
+
+## Goal
+
+To become a Professional Mechanical Design Engineer.
